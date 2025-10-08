@@ -1,0 +1,20 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python bytecode files
+*.pyc
+
+# Virtual environment directories
+venv/
+.venv/
+
+# Operating system specific files
+.DS_Store # macOS
+Thumbs.db # Windows
+
+# Editor or IDE specific files
+.vscode/
+.idea/
+
+# Data or output directories (if you choose not to commit them)
+model-prep/models/
