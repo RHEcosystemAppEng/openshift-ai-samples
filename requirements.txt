@@ -2,3 +2,4 @@ torch
 sentence_transformers
 pycurl
 openai
+elasticsearch
